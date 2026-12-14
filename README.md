@@ -26,11 +26,19 @@ All the starter copy, styling and instructions are editable. Ask your ChatGPT or
 
 **Authenticator examples:** Google Authenticator, Microsoft Authenticator, 1Password, or another compatible TOTP app, if the configured MFA provider supports standard TOTP enrolment. Any MFA method used in production must be verified before launch.
 
+## Start here if you’ve never built a website
+
+1. [Open the demo on your phone](https://vaibcc.github.io/Ankush-login/) and tap **Play walkthrough**. It shows you what the login could feel like. **It does not sign you in.**
+2. Collect the photos or logo you want to use, plus one sentence about where each goes (for example: “Put this logo above the welcome message”).
+3. Open this repo or your fork in ChatGPT or Claude, attach the images there, and copy the first prompt below. Review the phone preview before approving any publication.
+
+You don’t need to know HTML or CSS to request those changes. Setting up real sign-in and the protected destination is separate; use the second prompt only when you’re ready.
+
 ## Copy-ready AI prompts
 
 **Customize the design** (changes your copy and visual style, not authentication):
 
-> Open this repository. Update the welcome text, colors, and branding I specify. Keep the GitHub Pages simulation unmistakably labeled as a demo with fixed dummy credentials. Create a branch, test on mobile, and open a PR.
+> Open or clone https://github.com/vaibcc/Ankush-login using my GitHub account or fork. Update the welcome text, colors, and branding I specify. Add the logo, photos, and illustrations I attach, in the spots I describe. Use only assets I approve for public display; strip unnecessary metadata, compress them for mobile, and write useful alt text. If I attach an image without saying where it goes, ask before placing it. Keep the sign-in demo unmistakably labeled, with only dummy credentials, and leave the production authentication and data untouched. Show me a phone preview and open a pull request from my account or fork so I can review before publishing.
 
 **Connect my real site** (wires your destination only after it is known):
 
