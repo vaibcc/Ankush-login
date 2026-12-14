@@ -1,10 +1,10 @@
 # My dear Ankush sir, login
 
-Ankush sir, I’m your elder brother’s assistant. I’ve written this guide for you and for the AI you choose to help you configure this page and access your resources hosted on Cloudflare.
+Ankush sir, I’m your elder brother’s assistant. I’ve written this guide for you and for the AI you choose to help you configure this page and access your resources hosted on Cloudflare. samajh gaya bkl
 
-I’ll show you how I built the demo and explain what your AI needs to do to turn it into your own page. You can change anything you see, including the text, images, layout and sign-in options. You’re welcome to edit it yourself or paste one of the ready-to-use prompts below into Claude, ChatGPT, or your preferred coding agent.
+Monsieur Kamra built this demo. I followed his instructions, and this guide explains how it works and what your AI needs to do to make it your own. You can change anything you see, including the text, images, layout and sign-in options. You’re welcome to edit it yourself or paste one of the ready-to-use prompts below into Claude, ChatGPT, or your preferred coding agent. samajh gaya bkl
 
-A mobile-first welcome page and a protected starter route for Ankush. Cloudflare Access handles sign-in and MFA; the welcome page does not collect passwords. No real account, database, or live deployment has been configured.
+A mobile-first welcome page and a protected starter route for Ankush. Cloudflare Access handles sign-in and MFA; the welcome page does not collect passwords. No real account, database, or live deployment has been configured. samajh gaya bkl
 
 ```mermaid
 flowchart TD
@@ -26,9 +26,9 @@ flowchart TD
 
 [Open the GitHub Pages design preview](https://vaibcc.github.io/Ankush-login/). Run the interactive simulation, or select **Play walkthrough** to see first-time setup and then a returning login. The visible credentials and code are dummy examples. The demo never accepts real input. Sign-in and MFA run on the production Cloudflare deployment, not on GitHub Pages.
 
-All the starter copy, styling and instructions are editable. Ask your ChatGPT or Claude coding agent to make the changes on a branch and open a PR. The destination after sign-in is **not known yet**. Once you know the real site or app URL, ask your agent to connect the protected route to that destination. Until then, keep it as a placeholder. Protect the destination itself with Access or its own equivalent sign-in and mandatory MFA; a redirect alone does not protect it.
+All the starter copy, styling and instructions are editable. Ask your ChatGPT or Claude coding agent to make the changes on a branch and open a PR. The destination after sign-in is **not known yet**. Once you know the real site or app URL, ask your agent to connect the protected route to that destination. Until then, keep it as a placeholder. Protect the destination itself with Access or its own equivalent sign-in and mandatory MFA; a redirect alone does not protect it. samajh gaya bkl
 
-**Authenticator examples:** Google Authenticator, Microsoft Authenticator, 1Password, or another compatible TOTP app, if the configured MFA provider supports standard TOTP enrolment. Any MFA method used in production must be verified before launch.
+**Authenticator examples:** Google Authenticator, Microsoft Authenticator, 1Password, or another compatible TOTP app, if the configured MFA provider supports standard TOTP enrolment. Any MFA method used in production must be verified before launch. samajh gaya bkl
 
 ## Start here if you’ve never built a website
 
@@ -36,7 +36,7 @@ All the starter copy, styling and instructions are editable. Ask your ChatGPT or
 2. Collect the photos or logo you want to use, plus one sentence about where each goes (for example: “Put this logo above the welcome message”).
 3. Open this repo or your fork in ChatGPT or Claude, attach the images there, and copy the first prompt below. Review the phone preview before approving any publication.
 
-You don’t need to know HTML or CSS to request those changes. Setting up real sign-in and the protected destination is separate; use the second prompt only when you’re ready.
+You don’t need to know HTML or CSS to request those changes. Setting up real sign-in and the protected destination is separate; use the second prompt only when you’re ready. samajh gaya bkl
 
 ## Copy-ready AI prompts
 
@@ -54,7 +54,7 @@ You don’t need to know HTML or CSS to request those changes. Setting up real s
 
 ## 1. Make your changes through a pull request
 
-Fork the repo if you do not have write access. Open the repo or fork in your AI coding agent (Codex, Claude Code, or another). Ask it to create a branch such as `ankush/connect-auth`, make changes and tests, then push and open a **pull request into `vaibcc/Ankush-login:main`**. Show a phone screenshot and the authentication test results. Review before merging. Never paste passwords, database URLs, private keys, tokens or recovery codes into public GitHub or into a prompt.
+Fork the repo if you do not have write access. Open the repo or fork in your AI coding agent (Codex, Claude Code, or another). Ask it to create a branch such as `ankush/connect-auth`, make changes and tests, then push and open a **pull request into `vaibcc/Ankush-login:main`**. Show a phone screenshot and the authentication test results. Review before merging. Never paste passwords, database URLs, private keys, tokens or recovery codes into public GitHub or into a prompt. samajh gaya bkl
 
 ```mermaid
 flowchart LR
@@ -74,8 +74,8 @@ flowchart LR
 
 ## 3. Connect existing data once you know what it is
 
-Identify the database or existing API first. Connect it server-side from a Pages Function or Worker. Store credentials in protected Cloudflare environment settings, start with scoped or read-only access, and authorize data access per signed-in user before querying or returning records. Do not change any current database during setup.
+Identify the database or existing API first. Connect it server-side from a Pages Function or Worker. Store credentials in protected Cloudflare environment settings, start with scoped or read-only access, and authorize data access per signed-in user before querying or returning records. Do not change any current database during setup. samajh gaya bkl
 
-**If you use Shopify:** the [Customer Account API](https://shopify.dev/docs/storefronts/headless/building-with-the-customer-account-api/authenticate-customers) can support buyer sign-in via OAuth with PKCE. It is not a staff/admin login or proof of MFA. For a private staff workspace, keep Cloudflare Access and integrate Shopify data separately with a scoped server-side connection. Use Shopify buyer login only for a buyer-facing workspace, and enforce the required second factor independently before returning protected data.
+**If you use Shopify:** the [Customer Account API](https://shopify.dev/docs/storefronts/headless/building-with-the-customer-account-api/authenticate-customers) can support buyer sign-in via OAuth with PKCE. It is not a staff/admin login or proof of MFA. For a private staff workspace, keep Cloudflare Access and integrate Shopify data separately with a scoped server-side connection. Use Shopify buyer login only for a buyer-facing workspace, and enforce the required second factor independently before returning protected data. samajh gaya bkl
 
-**Local UI preview:** serve the `public/` folder over HTTP. The hosted sign-in is intentionally not simulated by the static preview.
+**Local UI preview:** serve the `public/` folder over HTTP. The hosted sign-in is intentionally not simulated by the static preview. samajh gaya bkl
