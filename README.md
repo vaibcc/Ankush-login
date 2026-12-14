@@ -3,19 +3,38 @@
 A mobile-first welcome page and a protected starter route for Ankush. Cloudflare Access handles sign-in and MFA; the welcome page does not collect passwords. No real account, database, or live deployment has been configured.
 
 ```mermaid
-flowchart LR
-  A[Welcome page] --> B[Cloudflare Access]
-  B --> C[Identity provider sign-in]
-  C --> D[Required second factor]
-  D --> E[Protected workspace]
-  E -. Later .-> F[Existing database]
+flowchart TD
+  A[Welcome page] --> G[Google sign-in]
+  A --> M[Microsoft sign-in]
+  A --> P[ID and password]
+  P --> DB[Existing authentication service or managed user store]
+  G --> F[Mandatory MFA for every sign-in route]
+  M --> F
+  DB --> F
+  F --> N[First sign-in: enrol a compatible authenticator]
+  F --> R[Returning user: enter the current code]
+  N --> V[Verify authenticator code]
+  R --> V
+  V --> Z[Protected destination: add real URL later]
 ```
 
 ## Open the page
 
-[Open the GitHub Pages design preview](https://vaibcc.github.io/Ankush-login/). This is only the static welcome page. Sign-in and MFA run on the production Cloudflare deployment, not on GitHub Pages.
+[Open the GitHub Pages design preview](https://vaibcc.github.io/Ankush-login/). Run the interactive simulation, or select **Play walkthrough** to see first-time setup and then a returning login. The visible credentials and code are dummy examples. The demo never accepts real input. Sign-in and MFA run on the production Cloudflare deployment, not on GitHub Pages.
 
 All the starter copy, styling and instructions are editable. Ask your ChatGPT or Claude coding agent to make the changes on a branch and open a PR. The destination after sign-in is **not known yet**. Once you know the real site or app URL, ask your agent to connect the protected route to that destination. Until then, keep it as a placeholder. Protect the destination itself with Access or its own equivalent sign-in and mandatory MFA; a redirect alone does not protect it.
+
+**Authenticator examples:** Google Authenticator, Microsoft Authenticator, 1Password, or another compatible TOTP app, if the configured MFA provider supports standard TOTP enrolment. Any MFA method used in production must be verified before launch.
+
+## Copy-ready AI prompts
+
+**Customize the design** (changes your copy and visual style, not authentication):
+
+> Open this repository. Update the welcome text, colors, and branding I specify. Keep the GitHub Pages simulation unmistakably labeled as a demo with fixed dummy credentials. Create a branch, test on mobile, and open a PR.
+
+**Connect my real site** (wires your destination only after it is known):
+
+> Clone or pull https://github.com/vaibcc/Ankush-login using my GitHub account. Ask me for the production hostname, protected destination and existing authentication service or user database. Help me configure Google and Microsoft OAuth/OIDC and an ID/password path that verifies users server-side through that existing auth service or a managed user store. Never store or migrate plaintext passwords. Authenticate all three paths before MFA, and require MFA before granting access. Connect the Cloudflare deployment to the actual protected site. Configure named-user access and mandatory MFA, verify first-time enrolment and returning sign-in, and require server-side authorization on the destination. Never ask me to put secrets in code, commits or this chat. Keep public GitHub Pages simulation-only. Open a PR and list the Cloudflare settings I must configure myself.
 
 ## 1. Make your changes through a pull request
 
