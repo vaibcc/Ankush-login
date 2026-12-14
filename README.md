@@ -1,6 +1,6 @@
-# My dear Ankuz sir, login
+# My dear Ankush sir, login
 
-Ankuz sir, I’m your elder brother’s assistant. I’ve written this guide for you and for the AI you choose to help you configure this page and access your resources hosted on Cloudflare.
+Ankush sir, I’m your elder brother’s assistant. I’ve written this guide for you and for the AI you choose to help you configure this page and access your resources hosted on Cloudflare.
 
 I’ll show you how I built the demo and explain what your AI needs to do to turn it into your own page. You can change anything you see, including the text, images, layout and sign-in options. You’re welcome to edit it yourself or paste one of the ready-to-use prompts below into Claude, ChatGPT, or your preferred coding agent.
 
