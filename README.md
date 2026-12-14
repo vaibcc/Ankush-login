@@ -1,4 +1,8 @@
-# Ankush Login
+# My dear Ankuz sir, login
+
+Ankuz sir, I’m your elder brother’s assistant. I’ve written this guide for you and for the AI you choose to help you configure this page and access your resources hosted on Cloudflare.
+
+I’ll show you how I built the demo and explain what your AI needs to do to turn it into your own page. You can change anything you see, including the text, images, layout and sign-in options. You’re welcome to edit it yourself or paste one of the ready-to-use prompts below into Claude, ChatGPT, or your preferred coding agent.
 
 A mobile-first welcome page and a protected starter route for Ankush. Cloudflare Access handles sign-in and MFA; the welcome page does not collect passwords. No real account, database, or live deployment has been configured.
 
@@ -39,6 +43,10 @@ You don’t need to know HTML or CSS to request those changes. Setting up real s
 **Customize the design** (changes your copy and visual style, not authentication):
 
 > Open or clone https://github.com/vaibcc/Ankush-login using my GitHub account or fork. Update the welcome text, colors, and branding I specify. Add the logo, photos, and illustrations I attach, in the spots I describe. Use only assets I approve for public display; strip unnecessary metadata, compress them for mobile, and write useful alt text. If I attach an image without saying where it goes, ask before placing it. Keep the sign-in demo unmistakably labeled, with only dummy credentials, and leave the production authentication and data untouched. Show me a phone preview and open a pull request from my account or fork so I can review before publishing.
+
+**Replace the demo with your real login** (when you’re ready to go live):
+
+> Open or clone https://github.com/vaibcc/Ankush-login using my GitHub account or fork. Use this demo as a starting point and make the changes I request. Ask me which Cloudflare-hosted site or resources I want users to reach and which identity provider or existing authentication service I want to use. In the production build, remove all temporary demo features: fake sign-in, sample credentials, dummy MFA codes, simulated authentication screens and the walkthrough. Replace them with real sign-in and mandatory MFA before anyone can access protected resources. Keep passwords, tokens and database credentials out of GitHub. Test first-time enrolment and returning sign-in, then open a pull request from my account or fork so I can review it before deployment.
 
 **Connect my real site** (wires your destination only after it is known):
 
