@@ -11,6 +11,12 @@ flowchart LR
   E -. Later .-> F[Existing database]
 ```
 
+## Open the page
+
+[Open the GitHub Pages design preview](https://vaibcc.github.io/Ankush-login/). This is only the static welcome page. Sign-in and MFA run on the production Cloudflare deployment, not on GitHub Pages.
+
+All the starter copy, styling and instructions are editable. Ask your ChatGPT or Claude coding agent to make the changes on a branch and open a PR. The destination after sign-in is **not known yet**. Once you know the real site or app URL, ask your agent to connect the protected route to that destination. Until then, keep it as a placeholder. Protect the destination itself with Access or its own equivalent sign-in and mandatory MFA; a redirect alone does not protect it.
+
 ## 1. Make your changes through a pull request
 
 Fork the repo if you do not have write access. Open the repo or fork in your AI coding agent (Codex, Claude Code, or another). Ask it to create a branch such as `ankush/connect-auth`, make changes and tests, then push and open a **pull request into `vaibcc/Ankush-login:main`**. Show a phone screenshot and the authentication test results. Review before merging. Never paste passwords, database URLs, private keys, tokens or recovery codes into public GitHub or into a prompt.
